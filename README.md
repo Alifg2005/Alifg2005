@@ -1,30 +1,38 @@
 # Hi, I'm Ali Alghanim 👋
 
-Senior Computer Science student at Imam Abdulrahman Bin Faisal University (graduating June 2027), based in the Eastern Province, Saudi Arabia.
-I build web interfaces with **React + TypeScript** and 2D games with **Unity**.
+Final-year Computer Science student at Imam Abdulrahman Bin Faisal University, graduating in June 2027 and based in the Eastern Province, Saudi Arabia. I build web interfaces with React and TypeScript, and I'm interested in frontend and web development.
 
-- 💼 Software Engineering Co-op at the Capsule Tahawul initiative (full-stack educational platform)
-- 🎮 Co-developer of *The Timbering Dead*, a 2D Unity game shown at the college Game Expo
-- 🌱 Looking for junior frontend, full-stack or game development roles
+- 💼 Software Engineer (Co-op) at the Capsule Tahawul initiative, Jul–Aug 2026. On a web development team, I developed the Home and About Us pages and supported teammates on other pages.
+- 🎮 Deputy Lead, Game Development Unit, Programming Club, IAU (since Oct 2026)
+- 🌱 Open to internships and flexible part-time or remote work alongside my studies
 
-## Featured projects
+## Projects
 
-| Project | What it is | Stack | Live |
+| Project | What it is | My part | Links |
 | --- | --- | --- | --- |
-| [CS526 Study Hub](https://github.com/Alifg2005/cs526-study-hub) | Lecture reviews, essay practice and 20-question quizzes for Mobile App Development | React, TypeScript, Tailwind, Vitest | [Demo](https://cs526-study-hub.vercel.app) |
-| [Parallel Architecture Review](https://github.com/Alifg2005/parallel-architecture-review) | Study platform for Parallel Computer Architecture | React, TypeScript | [Demo](https://parallel-architecture-review.vercel.app) |
-| [AI Principles Review](https://github.com/Alifg2005/ai-principles-review) | Chapter quizzes with instant scoring and explanations | React, TypeScript | [Demo](https://ai-principles-review.vercel.app) |
-| [DM & DW Study Hub](https://github.com/Alifg2005/dm-dw-study-hub) | Data Mining & Data Warehouse reviews, MCQs and written practice | React, TypeScript | [Demo](https://dm-dw-study-hub.vercel.app) |
-| [Coffee Roots](https://github.com/Alifg2005/coffee-root-M3) | Coffee store with cart, login and admin dashboard | PHP, MySQL, HTML, CSS, JS | [Front-end demo](https://coffee-roots-phi.vercel.app) |
-| [The Timbering Dead](https://github.com/rubaian/TheTimberingDead) | 2D survival platformer (team of three) | Unity, C# | [itch.io](https://fayhan.itch.io/the-timbering-dead) |
+| **Coffee Roots** | Coffee shop website, university team project | Wrote most of the front end in HTML, CSS and JavaScript | [Site](https://coffee-roots-36fv.vercel.app) · [Code](https://github.com/Alifg2005/Coffee-Roots) |
+| **The Timbering Dead** | 2D Unity platformer by a team of three | Programmed player movement, combat, health and enemy behavior in C# | [Play](https://fayhan.itch.io/the-timbering-dead) · [Code](https://github.com/rubaian/TheTimberingDead) |
+| **The Art of Deduction** | 3D detective game for Windows, AI-assisted | Came up with the idea, guided the AI, reviewed its output and handled the release with AI assistance. The code, art, sound, story and dialogue were created with Claude | [Play](https://ali-stacktrace.itch.io/the-art-of-deduction) · [Code](https://github.com/Alifg2005/The-Art-of-Deduction) |
 
-## Tech
+### Course review websites
 
-**Frontend:** React · TypeScript · JavaScript · HTML · CSS · Tailwind CSS · Vite<br>
-**Backend:** Node.js · Express · PostgreSQL · Prisma · REST APIs · JWT · PHP<br>
-**Games:** Unity · C#<br>
-**Other:** Java · Python · C++ · Git · Postman · Vercel · Railway
+Four AI-assisted study sites for my university courses, in React and TypeScript. I planned and organized the content, guided the AI tools that generated the code, reviewed the results and asked for revisions.
+
+| Site | Course | Links |
+| --- | --- | --- |
+| **AI Principles Review** | Artificial Intelligence | [Site](https://ai-principles-review.vercel.app) · [Code](https://github.com/Alifg2005/ai-principles-review) |
+| **Data Mining & Data Warehouse Study Hub** | Data Mining | [Site](https://dm-dw-study-hub.vercel.app) · [Code](https://github.com/Alifg2005/dm-dw-study-hub) |
+| **Parallel Computer Architecture Review** | Parallel Computing | [Site](https://parallel-architecture-review.vercel.app) · [Code](https://github.com/Alifg2005/parallel-architecture-review) |
+| **CS526 Study Hub** | Mobile App Development | [Site](https://cs526-study-hub.vercel.app) · [Code](https://github.com/Alifg2005/cs526-study-hub) |
+
+## Skills
+
+- **Main:** React · TypeScript · JavaScript · HTML · CSS · Tailwind CSS
+- **Exposure through the co-op:** Node.js · Express · PostgreSQL · Prisma · REST APIs
+- **Coursework:** Java · Python · C++
+- **Game development:** Unity · C#
+- **Tools:** Git · GitHub · Postman · Vite · Vercel
 
 ## Contact
 
-[Portfolio](https://portfolio-lilac-nine-44.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/alifalghanim) · afaalghanim@gmail.com
+[Portfolio](https://portfolio-4ubp.vercel.app) · [LinkedIn](https://www.linkedin.com/in/alifalghanim) · afaalghanim@gmail.com
